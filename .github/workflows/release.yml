@@ -112,5 +112,5 @@ jobs:
           gh release create "$TAG" dist/module.json dist/module.zip \
             --repo "$REPO" \
             --verify-tag \
-            --title "$TAG" \
+            --title "Release $TAG" \
             --generate-notes
