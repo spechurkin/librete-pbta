@@ -1,0 +1,116 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - '*.*.*'
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Validate tag format and default branch
+        env:
+          TAG: ${{ github.ref_name }}
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          if [[ ! "$TAG" =~ ^[0-9]+\.[0-9]+\.[0-9]+[0-9A-Za-z.-]*$ ]]; then
+            echo "Invalid release tag format (expected e.g. 1.0.0 or 1.0.0a): $TAG" >&2
+            exit 1
+          fi
+          if [[ "$DEFAULT_BRANCH" != "main" && "$DEFAULT_BRANCH" != "master" ]]; then
+            echo "Default branch must be 'main' or 'master', got: $DEFAULT_BRANCH" >&2
+            exit 1
+          fi
+
+      - name: Checkout repository with full history
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - name: Verify tag commit is on default branch
+        env:
+          TAG: ${{ github.ref_name }}
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          git fetch --force origin \
+            "refs/heads/${DEFAULT_BRANCH}:refs/remotes/origin/${DEFAULT_BRANCH}" \
+            "refs/tags/${TAG}:refs/tags/${TAG}"
+          TAG_COMMIT="$(git rev-parse --verify "refs/tags/${TAG}^{commit}")"
+          if ! git merge-base --is-ancestor "$TAG_COMMIT" "refs/remotes/origin/${DEFAULT_BRANCH}"; then
+            echo "Tag ${TAG} (${TAG_COMMIT}) is not reachable from origin/${DEFAULT_BRANCH}." >&2
+            exit 1
+          fi
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+
+      - name: Verify tag matches package.json version
+        env:
+          TAG: ${{ github.ref_name }}
+        run: |
+          PKG_VERSION="$(node -p 'JSON.parse(require("node:fs").readFileSync("package.json", "utf8")).version')"
+          if [[ "$TAG" != "$PKG_VERSION" ]]; then
+            echo "Tag ${TAG} does not match package.json version (${PKG_VERSION})." >&2
+            exit 1
+          fi
+
+      - name: Run module verification checks
+        run: npm run check
+
+      - name: Build module release artifacts
+        run: npm run build
+
+      - name: Verify release bundle
+        run: |
+          node -e '
+            const fs = require("node:fs");
+            const pkg = JSON.parse(fs.readFileSync("package.json", "utf8"));
+            const manifest = JSON.parse(fs.readFileSync("dist/module.json", "utf8"));
+            if (manifest.version !== pkg.version) {
+              throw new Error(`dist/module.json version (${manifest.version}) !== package.json (${pkg.version})`);
+            }
+            if (!manifest.download.endsWith(`/releases/download/${pkg.version}/module.zip`)) {
+              throw new Error(`Unexpected download URL: ${manifest.download}`);
+            }
+          '
+          unzip -t dist/module.zip
+
+      - name: Upload verified release artifacts
+        uses: actions/upload-artifact@v7
+        with:
+          name: module-release
+          path: |
+            dist/module.json
+            dist/module.zip
+          retention-days: 1
+          if-no-files-found: error
+
+  release:
+    needs: verify
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Download verified release artifacts
+        uses: actions/download-artifact@v8
+        with:
+          name: module-release
+          path: dist
+
+      - name: Publish GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.ref_name }}
+          REPO: ${{ github.repository }}
+        run: |
+          gh release create "$TAG" dist/module.json dist/module.zip \
+            --repo "$REPO" \
+            --verify-tag \
+            --title "$TAG" \
+            --generate-notes

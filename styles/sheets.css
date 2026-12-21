@@ -1,0 +1,1012 @@
+/* --------------------------------------------------------------------------
+   Shared Sheet Base (Both PC and GM/Adversity Sheets)
+   Explicit colors protect readability in both Foundry Light and Dark modes.
+   -------------------------------------------------------------------------- */
+
+.pbta.sheet.actor.librete-sheet {
+    background: var(--librete-ink);
+    color: var(--librete-ink);
+    font-family: var(--librete-font-body);
+    min-width: 680px;
+    min-height: 620px;
+}
+
+.pbta.sheet.actor.librete-gm {
+    min-width: 600px;
+    min-height: 520px;
+}
+
+.pbta.sheet.actor.librete-sheet .window-header {
+    background: var(--librete-ink);
+    color: var(--librete-white);
+    border-bottom: 2px solid var(--librete-slate-mid);
+    font-family: var(--librete-font-heading);
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+.pbta.sheet.actor.librete-sheet .window-header a,
+.pbta.sheet.actor.librete-sheet .window-header button {
+    color: var(--librete-rain);
+}
+
+.pbta.sheet.actor.librete-sheet .window-header a:hover,
+.pbta.sheet.actor.librete-sheet .window-header button:hover {
+    color: var(--librete-white);
+}
+
+.pbta.sheet.actor.librete-sheet .window-content {
+    background: var(--librete-paper) url("../assets/ink-wash.svg") top center / 100% 180px no-repeat;
+    color: var(--librete-ink);
+    padding: var(--librete-space-3) var(--librete-space-4);
+    scrollbar-gutter: stable;
+}
+
+.pbta.sheet.actor.librete-sheet .sheet-wrapper {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    gap: var(--librete-space-3);
+    height: auto;
+    min-height: 100%;
+    background: transparent;
+    color: var(--librete-ink);
+}
+
+.pbta.sheet.actor.librete-sheet .sheet-header,
+.pbta.sheet.actor.librete-sheet .sheet-top {
+    flex: 0 0 auto;
+}
+
+.pbta.sheet.actor.librete-sheet .sheet-top {
+    display: flex;
+    flex-direction: column;
+    gap: var(--librete-space-3);
+}
+
+/* Inputs, Controls & Focus Affordances */
+.pbta.sheet.actor.librete-sheet input[type="text"],
+.pbta.sheet.actor.librete-sheet input[type="number"],
+.pbta.sheet.actor.librete-sheet select,
+.pbta.sheet.actor.librete-sheet textarea {
+    box-sizing: border-box;
+    background: var(--librete-white);
+    color: var(--librete-ink);
+    border: 1.5px solid var(--librete-ink);
+    border-radius: 0;
+    font-family: var(--librete-font-body);
+}
+
+/* Vertically center Chromium's `appearance: base-select` flex box contents. */
+.pbta.sheet.actor.librete-sheet select {
+    align-items: center;
+}
+
+.pbta.sheet.actor.librete-sheet input:focus-visible,
+.pbta.sheet.actor.librete-sheet select:focus-visible,
+.pbta.sheet.actor.librete-sheet textarea:focus-visible,
+.pbta.sheet.actor.librete-sheet button:focus-visible,
+.pbta.sheet.actor.librete-sheet .button:focus-visible,
+.pbta.sheet.actor.librete-sheet a:focus-visible {
+    outline: 2px solid var(--librete-slate);
+    outline-offset: 2px;
+    box-shadow: none;
+}
+
+.pbta.sheet.actor.librete-sheet .window-header a:focus-visible,
+.pbta.sheet.actor.librete-sheet .window-header button:focus-visible,
+.pbta.sheet.actor.librete-gm .sheet-header :focus-visible,
+.pbta.sheet.actor.librete-pc .stat[data-stat="token"] :focus-visible,
+.pbta.sheet.actor.librete-pc .stat.librete-bile-panel :focus-visible {
+    outline-color: var(--librete-white);
+}
+
+.pbta.sheet.actor.librete-sheet button:not(:disabled),
+.pbta.sheet.actor.librete-sheet .button:not(:disabled),
+.pbta.sheet.actor.librete-sheet select:not(:disabled),
+.pbta.sheet.actor.librete-sheet .token-modif,
+.pbta.sheet.actor.librete-sheet .item-group-label,
+.pbta.sheet.actor.librete-sheet .item-label,
+.pbta.sheet.actor.librete-sheet .item-control,
+.pbta.sheet.actor.librete-sheet .view-playbook.active,
+.pbta.sheet.actor.librete-sheet .advancement.active,
+.pbta.sheet.actor.librete-sheet label:has(input[type="checkbox"]:not(:disabled)),
+.pbta.sheet.actor.librete-sheet label:has(input[type="radio"]:not(:disabled)) {
+    cursor: pointer;
+}
+
+.pbta.sheet.actor.librete-sheet :disabled {
+    cursor: not-allowed;
+    opacity: 0.65;
+}
+
+.pbta.sheet.actor.librete-sheet button,
+.pbta.sheet.actor.librete-sheet .button {
+    box-sizing: border-box;
+    background: var(--librete-ink);
+    color: var(--librete-white);
+    border: 1.5px solid var(--librete-ink);
+    border-radius: 0;
+    box-shadow: none;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+}
+
+.pbta.sheet.actor.librete-sheet button:hover:not(:disabled),
+.pbta.sheet.actor.librete-sheet .button:hover:not(:disabled) {
+    background: var(--librete-slate);
+    border-color: var(--librete-slate);
+    color: var(--librete-white);
+}
+
+.pbta.sheet.actor.librete-sheet button:active:not(:disabled),
+.pbta.sheet.actor.librete-sheet .button:active:not(:disabled) {
+    background: var(--librete-ink-soft);
+    border-color: var(--librete-ink);
+}
+
+/* Editorial ProseMirror / Editor boxes */
+.pbta.sheet.actor.librete-sheet .editor {
+    min-height: 76px;
+    background: var(--librete-white);
+    border: 1.5px solid var(--librete-ink);
+    padding: 6px 8px;
+    color: var(--librete-ink);
+}
+
+.pbta.sheet.actor.librete-sheet .editor-content {
+    color: var(--librete-ink);
+    background: transparent;
+    padding: 2px 0;
+    line-height: 1.45;
+}
+
+.pbta.sheet.actor.librete-sheet .cell--aesthetics .cell--LongText .editor,
+.pbta.sheet.actor.librete-sheet .cell--aesthetics .cell--LongText .editor-container,
+.pbta.sheet.actor.librete-sheet .cell--aesthetics .cell--LongText .tox-tinymce,
+.pbta.sheet.actor.librete-sheet .cell--aesthetics .cell--LongText .tox-editor-container,
+.pbta.sheet.actor.librete-sheet .cell--aesthetics .cell--LongText .tox-sidebar-wrap,
+.pbta.sheet.actor.librete-sheet .cell--aesthetics .cell--LongText .tox-edit-area {
+    min-height: 92px;
+}
+
+.pbta.sheet.actor.librete-sheet .tab.description .sheet-tab {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin: 0;
+}
+
+.pbta.sheet.actor.librete-sheet .sheet-bottom .cell--bio .editor {
+    height: auto;
+    min-height: 160px;
+}
+
+.pbta.sheet.actor.librete-sheet .sheet-bottom .cell--bio .editor .editor-container {
+    min-height: 160px;
+}
+
+/* --------------------------------------------------------------------------
+   Sheet Header — Bold Editorial Rule (matches "Я — Жертва / Вожак / ...")
+   -------------------------------------------------------------------------- */
+
+.pbta.sheet.actor.librete-sheet .sheet-header {
+    border-bottom: 6px solid var(--librete-ink);
+    padding-bottom: 10px;
+    margin: 0;
+    min-height: 0;
+}
+
+.pbta.sheet.actor.librete-sheet .sheet-header__fields {
+    display: flex;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: var(--librete-space-3);
+}
+
+.pbta.sheet.actor.librete-sheet .sheet-header__fields > .input--title {
+    flex: 1 1 0%;
+    min-width: 160px;
+    background: transparent;
+    border: 0;
+    border-bottom: 2px solid var(--librete-ink);
+    font-family: var(--librete-font-heading);
+    font-size: 1.7rem;
+    font-weight: 900;
+    letter-spacing: -0.02em;
+    color: var(--librete-ink);
+    padding: 4px 6px;
+    margin: 0;
+    height: 40px;
+    line-height: 1.15;
+}
+
+.pbta.sheet.actor.librete-sheet .sheet-header__fields .sheet-playbook {
+    flex: 0 1 300px;
+    min-width: 220px;
+    max-width: 340px;
+    display: flex;
+    align-items: stretch;
+    flex-wrap: nowrap;
+    margin: 0;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+.pbta.sheet.actor.librete-sheet .sheet-header__fields .sheet-playbook .view-playbook,
+.pbta.sheet.actor.librete-sheet .sheet-header__fields .sheet-playbook .charplaybook,
+.pbta.sheet.actor.librete-sheet .sheet-header__fields .sheet-playbook .advancement {
+    box-sizing: border-box;
+    height: 36px;
+    line-height: 1;
+    margin: 0;
+    border: 2px solid var(--librete-ink);
+    border-radius: 0;
+}
+
+.pbta.sheet.actor.librete-sheet .sheet-header__fields .sheet-playbook .charplaybook {
+    flex: 1 1 0%;
+    min-width: 96px;
+    width: 100%;
+    border-left: 0;
+    font-family: var(--librete-font-body);
+    font-size: 0.94rem;
+    font-weight: 700;
+    line-height: 1.2;
+    background: var(--librete-white);
+    color: var(--librete-ink);
+    padding: 0 var(--librete-space-2);
+}
+
+.pbta.sheet.actor.librete-sheet .sheet-header__fields .sheet-playbook .view-playbook,
+.pbta.sheet.actor.librete-sheet .sheet-header__fields .sheet-playbook [data-action="advancement"] {
+    flex: 0 0 36px;
+    min-width: 36px;
+    width: 36px;
+    padding: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--librete-white);
+    color: var(--librete-ink);
+    opacity: 1;
+    transition: background-color 0.12s ease, color 0.12s ease;
+}
+
+.pbta.sheet.actor.librete-sheet .sheet-header__fields .sheet-playbook .advancement {
+    border-left: 0;
+    background: var(--librete-white);
+    color: var(--librete-ink);
+}
+
+.pbta.sheet.actor.librete-sheet .sheet-header__fields .sheet-playbook input.advancement {
+    flex: 0 0 42px;
+    min-width: 42px;
+    max-width: 42px;
+    width: 42px;
+    padding: 0 var(--librete-space-1);
+    text-align: center;
+    font-family: var(--librete-font-body);
+    font-size: 1rem;
+    font-weight: 800;
+    line-height: 1;
+}
+
+.pbta.sheet.actor.librete-sheet .sheet-header__fields .sheet-playbook .view-playbook.active,
+.pbta.sheet.actor.librete-sheet .sheet-header__fields .sheet-playbook .advancement.active {
+    background: var(--librete-ink);
+    color: var(--librete-white);
+}
+
+.pbta.sheet.actor.librete-sheet .cell--image {
+    background: transparent;
+    overflow: hidden;
+}
+
+.pbta.sheet.actor.librete-sheet .cell--image .profile-img {
+    box-sizing: border-box;
+    border: 2.5px solid var(--librete-ink);
+    border-radius: 0;
+    background: var(--librete-rain-light);
+    object-fit: cover;
+    display: block;
+    filter: grayscale(18%) contrast(1.04);
+}
+
+.pbta.sheet.actor.librete-pc .sheet-attributes .cell--image {
+    flex: 0 0 150px;
+    width: 150px;
+    min-width: 150px;
+    max-width: 150px;
+    height: 150px;
+    min-height: 150px;
+    max-height: 150px;
+    align-self: flex-start;
+    margin: 0;
+    padding: 0;
+}
+
+.pbta.sheet.actor.librete-pc .sheet-attributes .cell--image .profile-img {
+    width: 100%;
+    height: 100%;
+    min-width: 0;
+    max-width: none;
+    min-height: 0;
+    max-height: none;
+    aspect-ratio: 1 / 1;
+}
+
+/* --------------------------------------------------------------------------
+   Player Character (PC) — Iconic Black ЖЕЛЧЬ (Bile) Banner
+   -------------------------------------------------------------------------- */
+
+.pbta.sheet.actor.librete-pc .sheet-attributes {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: stretch;
+    gap: var(--librete-space-3);
+    margin: 0;
+}
+
+.pbta.sheet.actor.librete-pc .cell--stats {
+    flex: 1 1 auto;
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+}
+
+.pbta.sheet.actor.librete-pc .cell--stats .stats-list {
+    display: flex;
+    flex-wrap: nowrap;
+    width: 100%;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0 var(--librete-space-1) var(--librete-space-1) 0;
+}
+
+.pbta.sheet.actor.librete-pc .cell--stats .stats-list .stat[data-stat="token"],
+.pbta.sheet.actor.librete-pc .cell--stats .stats-list .stat.librete-bile-panel {
+    flex: 1 1 100%;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    min-height: 150px;
+    box-sizing: border-box;
+    background: var(--librete-ink);
+    color: var(--librete-white);
+    border: 3px solid var(--librete-ink);
+    border-radius: 0;
+    padding: var(--librete-space-3) var(--librete-space-4);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    align-content: center;
+    justify-content: center;
+    gap: var(--librete-space-2) 10px;
+    box-shadow: 4px 4px 0 var(--librete-rain);
+    transition: none;
+}
+
+.pbta.sheet.actor.librete-pc .cell--stats .stats-list .stat[data-stat="token"]:hover,
+.pbta.sheet.actor.librete-pc .cell--stats .stats-list .stat.librete-bile-panel:hover {
+    background: var(--librete-ink);
+}
+
+.pbta.sheet.actor.librete-pc .stat[data-stat="token"] .cell__title,
+.pbta.sheet.actor.librete-pc .stat.librete-bile-panel .cell__title {
+    flex: 1 1 100%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--librete-space-2);
+    color: var(--librete-white);
+    font-family: var(--librete-font-heading);
+    font-size: 1.4rem;
+    font-weight: 900;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    line-height: 1.1;
+    border-bottom: 1.5px solid rgba(255, 255, 255, 0.35);
+    padding: 0 0 6px;
+    margin: 0;
+}
+
+.pbta.sheet.actor.librete-pc .stat[data-stat="token"] .cell__title:hover,
+.pbta.sheet.actor.librete-pc .stat.librete-bile-panel .cell__title:hover {
+    color: var(--librete-rain);
+    text-shadow: none;
+}
+
+.pbta.sheet.actor.librete-pc .stat[data-stat="token"] .stat-value,
+.pbta.sheet.actor.librete-pc .stat.librete-bile-panel .stat-value {
+    box-sizing: border-box;
+    background: rgba(255, 255, 255, 0.12);
+    color: var(--librete-white);
+    border: 1.5px solid rgba(255, 255, 255, 0.65);
+    font-size: 1.45rem;
+    font-weight: 900;
+    line-height: 1;
+    text-align: center;
+    padding: 0 6px;
+    height: 36px;
+    flex: 0 0 64px;
+}
+
+.pbta.sheet.actor.librete-pc .stat[data-stat="token"] .token-modif,
+.pbta.sheet.actor.librete-pc .stat.librete-bile-panel .token-modif {
+    box-sizing: border-box;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--librete-white);
+    color: var(--librete-ink);
+    border: 1.5px solid var(--librete-white);
+    font-size: 1.35rem;
+    font-weight: 900;
+    line-height: 1;
+    height: 36px;
+    flex: 0 0 36px;
+    user-select: none;
+    transition: background-color 0.12s ease, color 0.12s ease;
+}
+
+.pbta.sheet.actor.librete-pc .stat[data-stat="token"] .token-modif:hover,
+.pbta.sheet.actor.librete-pc .stat.librete-bile-panel .token-modif:hover {
+    background: var(--librete-rain);
+    color: var(--librete-ink);
+}
+
+.pbta.sheet.actor.librete-pc .stat[data-stat="token"] .token-modif:active,
+.pbta.sheet.actor.librete-pc .stat.librete-bile-panel .token-modif:active {
+    background: var(--librete-slate-mid);
+    color: var(--librete-white);
+}
+
+.pbta.sheet.actor.librete-pc .librete-bile-meta {
+    flex: 1 1 100%;
+    text-align: center;
+    margin-top: 2px;
+}
+
+.pbta.sheet.actor.librete-pc .librete-bile-hint {
+    margin: 0;
+    font-size: 0.8rem;
+    line-height: 1.35;
+    text-transform: none;
+    color: var(--librete-rain);
+}
+
+/* 5+ Bile Explosion Warning State */
+.pbta.sheet.actor.librete-pc .cell--stats .stats-list .stat[data-stat="token"].bile-danger,
+.pbta.sheet.actor.librete-pc .cell--stats .stats-list .stat.librete-bile-panel.bile-danger,
+.pbta.sheet.actor.librete-pc .cell--stats .stats-list .stat[data-stat="token"].bile-danger:hover {
+    background: linear-gradient(180deg, var(--librete-ink) 0%, var(--librete-danger-bg) 100%);
+    border-color: var(--librete-danger);
+    box-shadow: 4px 4px 0 rgba(143, 29, 36, 0.35);
+}
+
+.pbta.sheet.actor.librete-pc .stat[data-stat="token"].bile-danger .stat-value,
+.pbta.sheet.actor.librete-pc .stat.librete-bile-panel.bile-danger .stat-value {
+    border-color: var(--librete-danger);
+    color: #ffd7da;
+}
+
+.pbta.sheet.actor.librete-pc .librete-bile-alert {
+    margin-top: var(--librete-space-2);
+    padding: 5px 10px;
+    background: var(--librete-danger);
+    color: var(--librete-white);
+    font-family: var(--librete-font-heading);
+    font-size: 0.8rem;
+    font-weight: 900;
+    letter-spacing: 0.08em;
+    line-height: 1.25;
+    text-transform: uppercase;
+}
+
+/* --------------------------------------------------------------------------
+   Section Titles & Authentic Libreté Horizontal Bar Checkboxes
+   Matches the printed archetype sheets (p. 109–129): sleek rectangular bars
+   -------------------------------------------------------------------------- */
+
+.pbta.sheet.actor.librete-sheet .cell__title {
+    font-family: var(--librete-font-heading);
+    font-weight: 900;
+    font-size: 0.92rem;
+    letter-spacing: 0.04em;
+    line-height: 1.15;
+    text-transform: uppercase;
+    color: var(--librete-ink);
+    border-bottom: 3px solid var(--librete-ink);
+    padding: 0 0 var(--librete-space-1);
+    margin: 0 0 6px;
+}
+
+.pbta.sheet.actor.librete-sheet .sheet-wrapper .sheet-top .sheet-attributes-top {
+    background: var(--librete-white);
+    border: 2px solid var(--librete-ink);
+    padding: 10px var(--librete-space-3);
+    margin: 0;
+}
+
+.pbta.sheet.actor.librete-sheet .sheet-wrapper .sheet-top .sheet-attributes-top:empty {
+    display: none;
+}
+
+.pbta.sheet.actor.librete-sheet .sheet-wrapper .sheet-top .sheet-attributes-top .cell--attributes-top {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: var(--librete-space-3) 14px;
+    align-items: stretch;
+}
+
+.pbta.sheet.actor.librete-sheet .sheet-wrapper .sheet-top .sheet-attributes-top .cell--attributes-top > .cell {
+    flex: 1 1 0%;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.pbta.sheet.actor.librete-sheet .sheet-wrapper .sheet-top .sheet-attributes-top .cell--attributes-top > .cell + .cell::before {
+    display: none;
+    content: none;
+}
+
+.pbta.sheet.actor.librete-sheet .cell__description--attr {
+    margin: 0 0 var(--librete-space-2);
+    font-size: 0.78rem;
+    line-height: 1.3;
+    color: var(--librete-slate-mid);
+}
+
+.pbta.sheet.actor.librete-sheet .cell--attributes-top input[type="text"],
+.pbta.sheet.actor.librete-sheet .cell--attributes-top .cell__clock,
+.pbta.sheet.actor.librete-sheet .cell--attributes-top .cell__radio {
+    margin-top: auto;
+}
+
+.pbta.sheet.actor.librete-sheet .cell--attributes-top input[type="text"] {
+    height: 32px;
+    line-height: 1;
+    padding: 0 var(--librete-space-2);
+    width: 100%;
+}
+
+.pbta.sheet.actor.librete-sheet .cell--moldLevel.librete-mold-critical input {
+    background: var(--librete-danger);
+    color: var(--librete-white);
+    border-color: var(--librete-danger);
+    font-weight: 900;
+}
+
+/* Horizontal rectangular bar checkboxes for Mold (Clock) and XP */
+.pbta.sheet.actor.librete-sheet .cell__clock,
+.pbta.sheet.actor.librete-sheet .cell__xp,
+.pbta.sheet.actor.librete-sheet .cell__clock:has(input[type="checkbox"]) {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 6px;
+    flex-wrap: nowrap;
+    width: 100%;
+    height: 32px;
+    min-height: 32px;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.pbta.sheet.actor.librete-sheet input.attr-clock,
+.pbta.sheet.actor.librete-sheet input.attr-xp {
+    -webkit-appearance: none;
+    appearance: none;
+    box-sizing: border-box;
+    flex: 1 1 18px;
+    min-width: 14px;
+    max-width: 28px;
+    width: 26px;
+    height: 14px;
+    line-height: 1;
+    padding: 0;
+    margin: 0;
+    align-self: center;
+    border: 2px solid var(--librete-ink);
+    border-radius: 0;
+    background: var(--librete-white);
+    cursor: pointer;
+    position: relative;
+    transition: background-color 0.12s ease;
+}
+
+.pbta.sheet.actor.librete-sheet input.attr-clock::before,
+.pbta.sheet.actor.librete-sheet input.attr-clock::after,
+.pbta.sheet.actor.librete-sheet input.attr-xp::before,
+.pbta.sheet.actor.librete-sheet input.attr-xp::after {
+    display: none;
+    content: none;
+}
+
+.pbta.sheet.actor.librete-sheet input.attr-clock:checked,
+.pbta.sheet.actor.librete-sheet input.attr-xp:checked {
+    background: var(--librete-ink);
+}
+
+.pbta.sheet.actor.librete-sheet .cell--moldPoints input.attr-clock:checked,
+.pbta.sheet.actor.librete-sheet .cell--mold input.attr-clock:checked {
+    background: var(--librete-slate);
+    border-color: var(--librete-ink);
+}
+
+.pbta.sheet.actor.librete-sheet .cell--wounds input.attr-clock:checked {
+    background: var(--librete-danger);
+    border-color: var(--librete-danger);
+}
+
+/* ListOne Radio Lists (Threat Type, Gang Type, Cloud Stage) */
+.pbta.sheet.actor.librete-sheet .cell__radio {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: var(--librete-space-1);
+}
+
+.pbta.sheet.actor.librete-sheet .sheet-attributes-top .cell__radio {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: var(--librete-space-2);
+}
+
+.pbta.sheet.actor.librete-sheet .cell__radio label {
+    display: flex;
+    align-items: center;
+    gap: var(--librete-space-2);
+    margin: 0;
+    padding: 5px var(--librete-space-2);
+    font-size: 0.85rem;
+    line-height: 1.3;
+    background: var(--librete-white);
+    border: 1px solid var(--librete-border-subtle);
+    color: var(--librete-ink);
+}
+
+.pbta.sheet.actor.librete-sheet .cell__radio label:has(input:checked) {
+    border-color: var(--librete-ink);
+    background: var(--librete-rain-light);
+    font-weight: 700;
+    box-shadow: inset 3px 0 0 var(--librete-ink);
+}
+
+.pbta.sheet.actor.librete-sheet .cell__radio input[type="radio"] {
+    flex: 0 0 16px;
+    width: 16px;
+    height: 16px;
+    margin: 0;
+}
+
+/* PC Named Wounds List (ListMany — PbtA renders <label class="flexrow">) */
+.pbta.sheet.actor.librete-pc .cell--wounds .cell__checkboxes {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.pbta.sheet.actor.librete-pc .cell--wounds .cell__checkboxes label {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--librete-space-2);
+    margin: 0;
+    font-size: 0.84rem;
+    line-height: 1.35;
+    padding: 6px var(--librete-space-2);
+    background: var(--librete-white);
+    border: 1px solid var(--librete-rain);
+    border-left: 3px solid var(--librete-ink);
+}
+
+.pbta.sheet.actor.librete-pc .cell--wounds .cell__checkboxes label:last-child {
+    border-left-color: var(--librete-danger);
+}
+
+.pbta.sheet.actor.librete-pc .cell--wounds input[type="checkbox"] {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 20px;
+    height: 12px;
+    flex: 0 0 20px;
+    margin: 3px 0 0;
+    border: 2px solid var(--librete-ink);
+    border-radius: 0;
+    background: var(--librete-white);
+}
+
+.pbta.sheet.actor.librete-pc .cell--wounds input[type="checkbox"]::before,
+.pbta.sheet.actor.librete-pc .cell--wounds input[type="checkbox"]::after {
+    display: none;
+    content: none;
+}
+
+.pbta.sheet.actor.librete-pc .cell--wounds input[type="checkbox"]:checked {
+    background: var(--librete-danger);
+    border-color: var(--librete-danger);
+}
+
+/* Left sidebar (Wounds, Armor, Look, Bile Triggers / GM Traits)
+   CSS Grid prevents Foundry .flexrow (flex-wrap: wrap) from dropping .sheet-main
+   below the sidebar and leaving dead horizontal space. */
+.pbta.sheet.actor.librete-sheet .sheet-wrapper .sheet-bottom {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    align-items: start;
+    gap: 14px;
+    margin: 0;
+    flex: 1 1 auto;
+}
+
+.pbta.sheet.actor.librete-sheet .sheet-wrapper .sheet-bottom:has(> section .cell--aesthetics) {
+    grid-template-columns: clamp(205px, 32%, 260px) minmax(0, 1fr);
+}
+
+.pbta.sheet.actor.librete-gm .sheet-wrapper .sheet-bottom:has(> section .cell--aesthetics) {
+    grid-template-columns: clamp(200px, 32%, 250px) minmax(0, 1fr);
+}
+
+.pbta.sheet.actor.librete-sheet .sheet-wrapper .sheet-bottom > section {
+    min-width: 0;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.pbta.sheet.actor.librete-sheet .cell--aesthetics {
+    box-sizing: border-box;
+    background: var(--librete-white);
+    border: 2px solid var(--librete-ink);
+    padding: var(--librete-space-3);
+}
+
+.pbta.sheet.actor.librete-sheet .cell--attributes-left {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    min-width: 0;
+}
+
+.pbta.sheet.actor.librete-sheet .cell--aesthetics input[type="text"] {
+    height: 32px;
+    padding: 0 var(--librete-space-2);
+    width: 100%;
+}
+
+.pbta.sheet.actor.librete-sheet .sheet-wrapper .sheet-bottom .sheet-main {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    align-self: start;
+    height: auto;
+    min-width: 0;
+    width: 100%;
+}
+
+.pbta.sheet.actor.librete-sheet .sheet-wrapper .sheet-bottom .sheet-main .sheet-body {
+    flex: 1 0 auto;
+    height: auto;
+    min-width: 0;
+    width: 100%;
+    max-width: 100%;
+}
+
+.pbta.sheet.actor.librete-sheet .sheet-wrapper .sheet-body .tab,
+.pbta.sheet.actor.librete-sheet .sheet-wrapper .sheet-body .sheet-tab,
+.pbta.sheet.actor.librete-sheet .sheet-wrapper .sheet-bottom .cell--bio {
+    height: auto;
+}
+
+.pbta.sheet.actor.librete-sheet .sheet-main .sheet-tab {
+    margin: 0;
+}
+
+/* --------------------------------------------------------------------------
+   Navigation Tabs & Moves / Equipment Lists
+   -------------------------------------------------------------------------- */
+
+.pbta.sheet.actor.librete-sheet .sheet-tabs.tabs {
+    display: flex;
+    flex: 0 0 38px;
+    flex-wrap: nowrap;
+    align-items: stretch;
+    border-bottom: 4px solid var(--librete-ink);
+    padding: 0;
+    height: 38px;
+    min-height: 38px;
+    max-height: 38px;
+    gap: var(--librete-space-1);
+    margin: 0 0 var(--librete-space-3);
+}
+
+.pbta.sheet.actor.librete-sheet .sheet-tabs.tabs .item {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    flex: 1 1 0%;
+    min-width: 0;
+    height: 100%;
+    min-height: 0;
+    border-radius: 0;
+    background: var(--librete-rain);
+    color: var(--librete-ink);
+    border: 2px solid var(--librete-ink);
+    border-bottom: 0;
+    font-family: var(--librete-font-heading);
+    font-weight: 800;
+    font-size: 0.85rem;
+    letter-spacing: 0.04em;
+    line-height: 1.2;
+    text-align: center;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    padding: 0 var(--librete-space-2);
+    margin: 0;
+}
+
+.pbta.sheet.actor.librete-sheet .sheet-tabs.tabs .item:hover {
+    background: var(--librete-slate-mid);
+    color: var(--librete-white);
+}
+
+.pbta.sheet.actor.librete-sheet .sheet-tabs.tabs .item.active {
+    background: var(--librete-ink);
+    color: var(--librete-white);
+}
+
+/* Resources strip (Forward / Ongoing) */
+.pbta.sheet.actor.librete-sheet .sheet-resources {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: flex-end;
+    gap: var(--librete-space-3);
+    background: var(--librete-rain-light);
+    border: 1.5px solid var(--librete-ink);
+    padding: var(--librete-space-2) var(--librete-space-3);
+    margin: 0 0 var(--librete-space-3);
+}
+
+.pbta.sheet.actor.librete-sheet .sheet-resources > .cell {
+    flex: 1 1 0%;
+    min-width: 0;
+}
+
+.pbta.sheet.actor.librete-sheet .sheet-resources .cell + .cell:not(.cell--roll-mode)::before {
+    display: none;
+    content: none;
+}
+
+.pbta.sheet.actor.librete-sheet .sheet-resources .cell__title {
+    font-size: 0.78rem;
+    line-height: 1.15;
+    border-bottom-width: 2px;
+    margin: 0 0 6px;
+    padding: 0 0 3px;
+}
+
+.pbta.sheet.actor.librete-sheet .sheet-resources .cell__wrapper {
+    display: flex;
+    align-items: stretch;
+    position: static;
+    width: 100%;
+}
+
+.pbta.sheet.actor.librete-sheet .sheet-resources .resource-control {
+    position: static;
+    flex: 0 0 30px;
+    width: 30px;
+    height: 30px;
+    padding: 0;
+    margin: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 1;
+    font-size: 1rem;
+    font-weight: 800;
+}
+
+.pbta.sheet.actor.librete-sheet .sheet-resources input[type="number"] {
+    height: 30px;
+    flex: 1 1 auto;
+    min-width: 0;
+    padding: 0 var(--librete-space-1);
+    text-align: center;
+    border-left: 0;
+    border-right: 0;
+    background: var(--librete-white);
+    font-size: 1rem;
+    font-weight: 800;
+    -moz-appearance: textfield;
+    appearance: textfield;
+}
+
+.pbta.sheet.actor.librete-sheet .sheet-resources input[type="number"]::-webkit-outer-spin-button,
+.pbta.sheet.actor.librete-sheet .sheet-resources input[type="number"]::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+/* --------------------------------------------------------------------------
+   GM / Adversity Sheets (NPC, Siren, Gang, Cloud)
+   Mirrors the stark black sidebars, Adversity pages (p. 67, 91, 127, 164–166)
+   -------------------------------------------------------------------------- */
+
+.pbta.sheet.actor.librete-gm .window-content {
+    background: var(--librete-rain-light) url("../assets/ink-wash.svg") top center / 100% 200px no-repeat;
+    border-left: 10px solid var(--librete-ink);
+}
+
+.pbta.sheet.actor.librete-gm .sheet-header {
+    background: var(--librete-ink);
+    color: var(--librete-white);
+    padding: var(--librete-space-3) 14px;
+    border-bottom: 4px solid var(--librete-slate-mid);
+    margin: 0;
+}
+
+.pbta.sheet.actor.librete-gm .sheet-header .cell--image {
+    flex: 0 0 72px;
+    width: 72px;
+    height: 72px;
+}
+
+.pbta.sheet.actor.librete-gm .sheet-header .profile-img {
+    width: 72px;
+    height: 72px;
+    max-height: 72px;
+    border-color: var(--librete-white);
+}
+
+.pbta.sheet.actor.librete-gm .sheet-header .input--title {
+    color: var(--librete-white);
+    border-bottom: 2px solid rgba(255, 255, 255, 0.4);
+}
+
+.pbta.sheet.actor.librete-gm .sheet-header .input--title::placeholder {
+    color: var(--librete-mist);
+}
+
+.pbta.sheet.actor.librete-gm .sheet-header .tagify {
+    background: rgba(255, 255, 255, 0.94);
+    border: 1.5px solid var(--librete-white);
+    border-radius: 0;
+}
+
+.pbta.sheet.actor.librete-gm .sheet-attributes-top,
+.pbta.sheet.actor.librete-gm .cell--aesthetics {
+    background: var(--librete-white);
+    border: 2px solid var(--librete-ink);
+    box-shadow: 3px 3px 0 rgba(11, 13, 16, 0.14);
+}
+
+/* Gang sheet accent */
+.pbta.sheet.actor.librete-gang .sheet-header {
+    background: linear-gradient(135deg, var(--librete-ink) 0%, var(--librete-slate) 100%);
+    border-bottom-color: var(--librete-ink);
+}
+
+/* Cloud sheet accent (First Drops -> Downpour -> Storm) */
+.pbta.sheet.actor.librete-cloud .sheet-header {
+    background: linear-gradient(135deg, #0b0d10 0%, #243340 60%, #435564 100%);
+    border-bottom: 4px solid var(--librete-danger);
+}
+
+/* Reduced Motion (R-39) */
+@media (prefers-reduced-motion: reduce) {
+    .pbta.sheet.actor.librete-sheet * {
+        transition: none !important;
+        animation: none !important;
+    }
+}

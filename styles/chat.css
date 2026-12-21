@@ -1,0 +1,167 @@
+/* --------------------------------------------------------------------------
+   Chat Cards (Failure <=7, Full Success 8-10, Excessive Success 11+)
+   -------------------------------------------------------------------------- */
+
+.pbta-chat-card.librete-chat-card button:focus-visible,
+.pbta-chat-card.librete-chat-card a:focus-visible {
+    outline: 2px solid var(--librete-slate);
+    outline-offset: 2px;
+    box-shadow: none;
+}
+
+.pbta-chat-card.librete-chat-card button:not(:disabled) {
+    cursor: pointer;
+}
+
+.pbta-chat-card.librete-chat-card :disabled {
+    cursor: not-allowed;
+    opacity: 0.65;
+}
+
+.pbta-chat-card.librete-chat-card {
+    background: var(--librete-paper);
+    color: var(--librete-ink);
+    border: 2px solid var(--librete-ink);
+    border-top: 5px solid var(--librete-ink);
+    padding: 10px;
+    font-family: var(--librete-font-body);
+}
+
+.pbta-chat-card.librete-chat-card .chat-title {
+    display: flex;
+    align-items: center;
+    gap: var(--librete-space-2);
+    border-bottom: 2px solid var(--librete-ink);
+    margin-bottom: var(--librete-space-2);
+    padding-bottom: 6px;
+}
+
+.pbta-chat-card.librete-chat-card .chat-title .item-icon {
+    flex: 0 0 36px;
+    width: 36px;
+    height: 36px;
+    object-fit: cover;
+    margin: 0;
+    border: 1.5px solid var(--librete-ink);
+    border-radius: 0;
+}
+
+.pbta-chat-card.librete-chat-card .cell__title {
+    color: var(--librete-ink);
+    font-family: var(--librete-font-heading);
+    font-size: 1.05rem;
+    font-weight: 900;
+    line-height: 1.2;
+    text-transform: uppercase;
+    border-bottom: 0;
+    margin: 0;
+}
+
+.pbta-chat-card.librete-chat-card .card-content .row {
+    margin-bottom: var(--librete-space-1);
+    line-height: 1.4;
+}
+
+.pbta-chat-card.librete-chat-card .result {
+    margin: var(--librete-space-2) 0;
+}
+
+.pbta-chat-card.librete-chat-card .result-label {
+    border-radius: 0;
+    border: 2px solid var(--librete-ink);
+    font-family: var(--librete-font-heading);
+    font-size: 0.92rem;
+    font-weight: 900;
+    letter-spacing: 0.05em;
+    line-height: 1.25;
+    text-transform: uppercase;
+    padding: 6px 10px;
+}
+
+.pbta-chat-card.librete-chat-card .result-details,
+.pbta-chat-card.librete-chat-card .result-choices {
+    padding: 6px var(--librete-space-2) 0;
+    font-size: 0.86rem;
+    line-height: 1.4;
+}
+
+/* <= 7 Failure */
+.pbta-chat-card.librete-chat-card .result.failure .result-label {
+    background: var(--librete-danger);
+    color: var(--librete-white);
+    border-color: var(--librete-danger);
+}
+
+/* 8-10 Full Success */
+.pbta-chat-card.librete-chat-card .result.success .result-label {
+    background: var(--librete-success);
+    color: var(--librete-white);
+    border-color: var(--librete-success);
+}
+
+/* 11+ Excessive Success (dangerously going too far!) */
+.pbta-chat-card.librete-chat-card .result.critical .result-label {
+    background: var(--librete-ink);
+    color: var(--librete-white);
+    border-color: var(--librete-excessive);
+    border-left-width: 8px;
+}
+
+.pbta-chat-card.librete-chat-card .card-buttons {
+    gap: 6px;
+    margin: var(--librete-space-2) 0;
+}
+
+.pbta-chat-card.librete-chat-card .card-buttons button {
+    min-height: 32px;
+    padding: var(--librete-space-1) var(--librete-space-2);
+    border-radius: 0;
+    font-size: 0.82rem;
+}
+
+.pbta-chat-card.librete-chat-card .dice-roll .dice-formula,
+.pbta-chat-card.librete-chat-card .dice-roll .dice-total {
+    background: var(--librete-white);
+    color: var(--librete-ink);
+    border: 1.5px solid var(--librete-ink);
+    border-radius: 0;
+    padding: var(--librete-space-1) var(--librete-space-2);
+    line-height: 1.3;
+    margin-bottom: var(--librete-space-1);
+}
+
+.pbta-chat-card.librete-chat-card .dice-roll .dice-total {
+    margin-bottom: 0;
+    font-size: 1.25rem;
+}
+
+.pbta-chat-card.librete-chat-card .conditions {
+    border-top: 1.5px solid var(--librete-ink);
+    margin-top: var(--librete-space-2);
+    padding-top: var(--librete-space-2);
+}
+
+.pbta-chat-card.librete-chat-card .conditions .cell__subtitle {
+    margin: 0 0 var(--librete-space-1);
+    font-size: 0.8rem;
+}
+
+.pbta-chat-card.librete-chat-card .conditions ul {
+    margin: var(--librete-space-1) 0 0;
+    padding-left: var(--librete-space-4);
+    font-size: 0.82rem;
+    line-height: 1.35;
+}
+
+.pbta-chat-card.librete-mold-card {
+    border-top-color: var(--librete-danger);
+    background: var(--librete-rain-light);
+}
+
+/* Reduced Motion (R-39) */
+@media (prefers-reduced-motion: reduce) {
+    .pbta-chat-card.librete-chat-card * {
+        transition: none !important;
+        animation: none !important;
+    }
+}

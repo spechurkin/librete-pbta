@@ -1,0 +1,5 @@
+2026/12/21-10:37:43.089 a498 Delete type=3 #1
+2026/12/21-10:37:43.099 a354 Level-0 table #5: started
+2026/12/21-10:37:43.103 a354 Level-0 table #5: 6106 bytes OK
+2026/12/21-10:37:43.104 a354 Delete type=0 #3
+2026/12/21-10:37:43.104 a354 Manual compaction at level-0 from '!items!libBasMove000001' @ 72057594037927935 : 1 .. '!items!libCtxMove000003' @ 0 : 0; will stop at (end)

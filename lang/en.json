@@ -1,0 +1,238 @@
+{
+  "Cancel": "Cancel",
+  "Confirm": "Confirm",
+  "PBTA": {
+    "Choice": "Choice"
+  },
+  "LIBRETE": {
+    "Module": {
+      "Title": "Libreté (PbtA)",
+      "Subtitle": "A Game of Lost Children"
+    },
+    "Packs": {
+      "basicMoves": "Libreté: Basic Childishnesses",
+      "archetypeMoves": "Libreté: Archetype Knowledges & Mold",
+      "playbooks": "Libreté: Archetypes (Playbooks)",
+      "equipment": "Libreté: Things, Weapons & Armor",
+      "gmMoves": "Libreté: Adversity & NPC Moves",
+      "sirens": "Libreté: Sirens & Monsters",
+      "rollTables": "Libreté: GM Tables (Child Generator)",
+      "journals": "Libreté: Rules & First Session Kit"
+    },
+    "SheetClass": {
+      "character": "Libreté Character Sheet",
+      "npc": "Libreté Adversity / NPC Sheet",
+      "other": "Libreté Gang / Cloud Sheet"
+    },
+    "RollResults": {
+      "failure": "Failure",
+      "success": "Full Success",
+      "critical": "Excessive Success"
+    },
+    "ActorTypes": {
+      "character": "Player Character (PC)",
+      "npc": "NPC / Siren",
+      "gang": "Gang Sheet",
+      "cloud": "Cloud Sheet"
+    },
+    "Character": {
+      "Bile": {
+        "Label": "Bile",
+        "Hint": "Gain 1–3 Bile from pain, loneliness, or fear. Invest 0–3 per attempt (+1 each). 5+ tokens = danger to EXPLODE.",
+        "ExplodeWarning": "5+ BILE — DANGER TO EXPLODE",
+        "RollButton": "Attempt (2d6 + Bile)"
+      },
+      "MoldLevel": "Mold Level",
+      "MoldLevelHint": "Starts at 0. At Level 5, the child transforms into a Siren.",
+      "MoldPoints": "Mold (5 = +1 lvl)",
+      "MoldPointsHint": "5 Mold points = +1 Mold Level, then clear marks.",
+      "Xp": "Experience (5 = +1 knowledge)",
+      "XpHint": "5 Experience points = choose a new Knowledge, then clear marks.",
+      "Wounds": {
+        "Label": "Wounds",
+        "Level1": "1: I need a few hours to catch my breath.",
+        "Level2": "2: I need painkillers and a good night's sleep.",
+        "Level3": "3: I need pills, a doctor, and all that!",
+        "Level4": "4: I'll never see my parents again..."
+      },
+      "Armor": "Protection",
+      "Look": "How Others See Me",
+      "BileTriggers": "I Often Gain Bile When...",
+      "Friends": "My So-Called Friends",
+      "Biography": "Story & Notes",
+      "MoveTypes": {
+        "basic": "Basic Childishnesses",
+        "archetype": "What I Can Do (Knowledges)",
+        "mold": "Mold Powers",
+        "context": "Contextual Childishnesses"
+      },
+      "EquipmentTypes": {
+        "trinkets": "My Things",
+        "weapons": "Weapons & Armor"
+      }
+    },
+    "NPC": {
+      "Age": "Age",
+      "Role": "Role in Libreté",
+      "Mold": "Mold Level",
+      "Wounds": "Resilience / Hits",
+      "ThreatType": {
+        "Label": "Category",
+        "Child": "Child of Libreté",
+        "GangLeader": "Gang Leader",
+        "Freak": "Freak / Misfit",
+        "Gang": "Gang",
+        "Obstacle": "Obstacle",
+        "Siren": "Siren",
+        "Adult": "Adult"
+      },
+      "Traits": "Description (Advantages / Drawbacks)",
+      "SpecialRules": "Special Rules",
+      "Notes": "Notes, Wants & Connections",
+      "Biography": "Backstory",
+      "MoveTypes": {
+        "npc": "NPC / Siren Childishnesses",
+        "mc": "Adversity Childishnesses"
+      },
+      "EquipmentTypes": {
+        "trinkets": "Things & Weapons"
+      }
+    },
+    "Gang": {
+      "Lair": "Our Lair",
+      "Size": "Size",
+      "GangType": {
+        "Label": "Gang Type",
+        "DirtyBullies": "Dirty Bullies",
+        "SickBastards": "Sick Bastards",
+        "Cultists": "Cultists",
+        "IrresponsibleBrats": "Irresponsible Brats",
+        "AngryMob": "Angry Mob",
+        "Family": "Family"
+      },
+      "WeWant": "We Want...",
+      "LikesHates": "We Love & Hate...",
+      "Members": "Gang Members (Name, Age, Role, Mold)",
+      "Notes": "Goals, Feuds & Relationship Map",
+      "MoveTypes": {
+        "npc": "Gang Childishnesses",
+        "mc": "Adversity Childishnesses"
+      },
+      "EquipmentTypes": {
+        "trinkets": "Supplies & Resources"
+      }
+    },
+    "Cloud": {
+      "Stage": {
+        "Label": "Cloud Stage",
+        "FirstDrops": "First Drops",
+        "Downpour": "Downpour",
+        "Storm": "Storm"
+      },
+      "FirstDrops": "First Drops",
+      "Downpour": "Downpour",
+      "Storm": "Storm",
+      "Involved": "Involved Gangs & Characters",
+      "Notes": "Adversity Notes",
+      "MoveTypes": {
+        "mc": "Adversity Childishnesses",
+        "npc": "Threat Moves"
+      },
+      "EquipmentTypes": {
+        "trinkets": "Key Objects & Clues"
+      }
+    },
+    "RollDialog": {
+      "Title": "Attempt: {name}",
+      "GenericTitle": "Childishness Attempt",
+      "BileLabel": "Invest Bile Tokens",
+      "BileAvailable": "Available: {current} (standard max: {limit})",
+      "BileExplodeHint": "To resist EXPLODING, you must invest 3 Bile tokens (up to 5 with Capricious).",
+      "PositionLabel": "Position",
+      "PositionWeakness": "Position of Weakness (-1)",
+      "PositionNeutral": "Balanced (0)",
+      "PositionStrength": "Position of Strength (+1)",
+      "ExtraModLabel": "Additional Modifier",
+      "ForwardToggle": "Apply Forward ({value})",
+      "OngoingToggle": "Apply Ongoing ({value})",
+      "SpendOnSuccess": "Discard invested Bile on Full / Excessive Success (8+)",
+      "SpendHint": "On Failure (7 or less), invested Bile tokens are kept.",
+      "RollButton": "Roll 2d6",
+      "CancelButton": "Cancel",
+      "InsufficientBile": "{actor} has only {current} Bile tokens available."
+    },
+    "Chat": {
+      "BileInvested": "Bile invested: {spent}",
+      "BileSpent": "Bile discarded: -{spent} (remaining: {remaining})",
+      "BileKept": "Failure — {spent} Bile kept (current: {remaining})",
+      "PositionStrength": "Position of Strength (+1)",
+      "PositionWeakness": "Position of Weakness (-1)",
+      "ExplodeAlert": "{actor} has {bile} Bile — Danger to EXPLODE!",
+      "MoldLevelUpTitle": "Mold Level Increased",
+      "MoldLevelUp": "{actor} reached 5 Mold points! Mold Level increased to {level}.",
+      "MoldSirenTransform": "{actor} reached Mold Level 5 — transformation into a Siren is complete!"
+    },
+    "Tags": {
+      "Wound1": {
+        "Value": "1 wound",
+        "Description": "Bare hands or improvised light strike: deals 1 wound."
+      },
+      "Wound2": {
+        "Value": "2 wounds",
+        "Description": "Heavy object, bat, or knife: deals 2 wounds."
+      },
+      "Wound3": {
+        "Value": "3 wounds",
+        "Description": "Heavy blade or firearm: deals 3 wounds."
+      },
+      "MeleeAdv": {
+        "Value": "weapon (+1 adv, +1 mandatory)",
+        "Description": "Grants 1 free advantage; in a Position of Strength you must add +1 to the roll."
+      },
+      "FirearmAdv": {
+        "Value": "firearm (+2 adv, +1 mandatory)",
+        "Description": "Grants 2 free advantages; in a Position of Strength you must add +1 to the roll."
+      },
+      "Protection1": {
+        "Value": "protection 1",
+        "Description": "Reduces incoming wounds by 1."
+      },
+      "Encumbrance": {
+        "Value": "burden (drawback)",
+        "Description": "Creates a drawback on physical childishnesses (Attack, Run Away, Play with Fire)."
+      },
+      "Cursed": {
+        "Value": "cursed (+2 free bile)",
+        "Description": "Grants +2 free Bile on Attack, Convince, or Threaten; excessive success is deadly."
+      },
+      "Area": {
+        "Value": "area",
+        "Description": "Can harm swarms of Sirens (Paper Birds, Moon Spiders, Flesh-Eating Locusts)."
+      },
+      "Fragile": {
+        "Value": "fragile",
+        "Description": "Easily broken or lost on an Excessive Success."
+      },
+      "Cherished": {
+        "Value": "cherished",
+        "Description": "Deeply meaningful keepsake from the old world or a friend."
+      }
+    },
+    "Settings": {
+      "Heading": "Libreté (PbtA)",
+      "AutoMoldLevel": {
+        "Name": "Auto-advance Mold Level at 5 points",
+        "Hint": "Automatically increase Mold Level by 1 and reset Mold points when the 5th Mold box is checked."
+      },
+      "DefaultMaxBile": {
+        "Name": "Allow investing up to 5 Bile in dialog",
+        "Hint": "Shows up to 5 Bile options in the roll dialog for Knowledges like Explosive Rage or Capricious (default slider still defaults to 0–3)."
+      },
+      "AutoGrantStartingMoves": {
+        "Name": "Auto-grant starting archetype Knowledges",
+        "Hint": "Automatically grants each archetype's pre-marked starting Knowledges when assigning a playbook to a character (Libreté, p. 10). Disable if the Adversity wants to choose or withhold them."
+      },
+      "WikiButton": "PbtA System Wiki"
+    }
+  }
+}

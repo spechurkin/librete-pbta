@@ -1,0 +1,239 @@
+# LIBRETÉ — Standalone PbtA Sheet Configuration (TOML reference)
+# Note: When the librete-pbta add-on module is enabled, it automatically injects
+# the localized sheet configuration and custom Bile roll mechanics via pbtaSheetConfig.
+
+rollFormula = "2d6"
+statToggle = false
+
+[statToken]
+default = 2
+min = 0
+max = 30
+
+[rollResults]
+[rollResults.failure]
+range = "7-"
+label = "Неудача"
+
+[rollResults.success]
+range = "8-10"
+label = "Полный успех"
+
+[rollResults.critical]
+range = "11+"
+label = "Чрезмерный успех"
+
+[character]
+label = "Персонаж игрока (ПИ)"
+
+[character.stats]
+
+[character.attributesTop]
+[character.attributesTop.moldLevel]
+type = "Number"
+label = "Уровень плесени"
+default = 0
+
+[character.attributesTop.moldPoints]
+type = "Clock"
+label = "Плесень (5 = +1 ур.)"
+max = 5
+default = 0
+
+[character.attributesTop.xp]
+type = "Xp"
+label = "Опыт (5 = +1 знание)"
+max = 5
+default = 0
+
+[character.attributesLeft]
+[character.attributesLeft.wounds]
+type = "ListMany"
+label = "Раны"
+options = [
+    "1: Мне нужно несколько часов, чтобы перевести дух.",
+    "2: Мне нужно болеутоляющее и хорошенько выспаться.",
+    "3: Мне нужны таблетки, доктора и всё такое!",
+    "4: Я больше никогда не увижу родителей..."
+]
+
+[character.attributesLeft.armor]
+type = "Number"
+label = "Защита"
+default = 0
+
+[character.attributesLeft.look]
+type = "LongText"
+label = "Каким меня видят"
+
+[character.attributesLeft.bileTriggers]
+type = "LongText"
+label = "Я часто получаю желчь, когда..."
+
+[character.description]
+[character.description.friends]
+label = "Мои так называемые друзья"
+[character.description.biography]
+label = "История и заметки"
+
+[character.moveTypes]
+[character.moveTypes.basic]
+label = "Обычные ребячества"
+creation = true
+[character.moveTypes.archetype]
+label = "Что я могу? (Знания)"
+playbook = true
+[character.moveTypes.mold]
+label = "Силы плесени"
+[character.moveTypes.context]
+label = "Особые ребячества"
+
+[character.equipmentTypes]
+trinkets = "Мои вещички"
+weapons = "Оружие и броня"
+
+[npc]
+label = "НИП / Сирена"
+
+[npc.attributesTop]
+[npc.attributesTop.age]
+type = "Text"
+label = "Возраст"
+
+[npc.attributesTop.role]
+type = "Text"
+label = "Роль в Либрете"
+
+[npc.attributesTop.mold]
+type = "Clock"
+label = "Плесень"
+max = 5
+default = 0
+
+[npc.attributesTop.wounds]
+type = "Clock"
+label = "Стойкость / Раны"
+max = 3
+default = 0
+
+[npc.attributesLeft]
+[npc.attributesLeft.threatType]
+type = "ListOne"
+label = "Тип"
+options = [
+    "Ребёнок Либрете",
+    "Вожак банды",
+    "Уродец",
+    "Банда",
+    "Препятствие",
+    "Сирена",
+    "Взрослый"
+]
+
+[npc.attributesLeft.traits]
+type = "LongText"
+label = "Описание (преимущества / помехи)"
+
+[npc.attributesLeft.specialRules]
+type = "LongText"
+label = "Особые правила"
+
+[npc.description]
+[npc.description.notes]
+label = "Заметки, желания и связи"
+[npc.description.biography]
+label = "История"
+
+[npc.moveTypes]
+npc = "Ребячества НИП / Сирены"
+mc = "Ребячества Невзгоды"
+
+[npc.equipmentTypes]
+trinkets = "Вещички и оружие"
+
+[gang]
+label = "Бланк банды"
+baseType = "npc"
+
+[gang.attributesTop]
+[gang.attributesTop.lair]
+type = "Text"
+label = "Наше логово"
+
+[gang.attributesTop.size]
+type = "Text"
+label = "Численность"
+
+[gang.attributesLeft]
+[gang.attributesLeft.gangType]
+type = "ListOne"
+label = "Тип банды"
+options = [
+    "Грязные бугаи",
+    "Больные ублюдки",
+    "Сектанты",
+    "Безответственные паршивцы",
+    "Злобная толпа",
+    "Семья"
+]
+
+[gang.attributesLeft.weWant]
+type = "LongText"
+label = "Мы хотим..."
+
+[gang.attributesLeft.likesHates]
+type = "LongText"
+label = "Мы любим и ненавидим..."
+
+[gang.description]
+[gang.description.members]
+label = "Члены банды (имя, возраст, роль, плесень)"
+[gang.description.notes]
+label = "Цели, ссоры и связи"
+
+[gang.moveTypes]
+npc = "Ребячества банды"
+mc = "Ребячества Невзгоды"
+
+[gang.equipmentTypes]
+trinkets = "Припасы и ресурсы"
+
+[cloud]
+label = "Бланк тучи"
+baseType = "npc"
+
+[cloud.attributesTop]
+[cloud.attributesTop.stage]
+type = "ListOne"
+label = "Стадия тучи"
+options = [
+    "Первые капли",
+    "Ливень",
+    "Буря"
+]
+
+[cloud.attributesLeft]
+[cloud.attributesLeft.firstDrops]
+type = "LongText"
+label = "Первая капля"
+
+[cloud.attributesLeft.downpour]
+type = "LongText"
+label = "Ливень"
+
+[cloud.attributesLeft.storm]
+type = "LongText"
+label = "Буря"
+
+[cloud.description]
+[cloud.description.involved]
+label = "Вовлечённые банды и персонажи"
+[cloud.description.notes]
+label = "Заметки Невзгоды"
+
+[cloud.moveTypes]
+mc = "Ребячества Невзгоды"
+npc = "Особые ребячества угрозы"
+
+[cloud.equipmentTypes]
+trinkets = "Ключевые предметы"

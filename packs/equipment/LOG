@@ -1,0 +1,5 @@
+2026/12/21-10:37:44.167 9298 Delete type=3 #1
+2026/12/21-10:37:44.182 ea8 Level-0 table #5: started
+2026/12/21-10:37:44.183 ea8 Level-0 table #5: 2858 bytes OK
+2026/12/21-10:37:44.186 ea8 Delete type=0 #3
+2026/12/21-10:37:44.186 ea8 Manual compaction at level-0 from '!items!libEqpItem000001' @ 72057594037927935 : 1 .. '!items!libEqpItem000011' @ 0 : 0; will stop at (end)

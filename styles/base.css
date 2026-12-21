@@ -1,0 +1,40 @@
+/* ==========================================================================
+   Libreté (PbtA) — Editorial Noir & Wet Storm Ink Theme (Foundry VTT v13–v14)
+   Palette sourced from the original Libreté book:
+   - Paper White:   #fbfcfd / #ffffff
+   - Jet Ink Black: #0b0d10
+   - Storm Slate:   #1e2a36 / #3a4c5c / #758694
+   - Wet Rain Mist: #e4eaef / #f1f4f7
+   - Bile Danger:   #8f1d24
+   - Steel Success: #1f4863
+   - Excessive:     #9e4410
+   ========================================================================== */
+
+:root {
+    --librete-ink: #0b0d10;
+    --librete-ink-soft: #1a222b;
+    --librete-slate: #263440;
+    --librete-slate-mid: #4a5d6e;
+    --librete-border-subtle: #5f707e;
+    --librete-mist: #7c8d9b;
+    --librete-rain: #dfe6ec;
+    --librete-rain-light: #f2f5f8;
+    --librete-paper: #fcfdfd;
+    --librete-white: #ffffff;
+    --librete-danger: #8f1d24;
+    --librete-danger-bg: #2a0a0d;
+    --librete-success: #1f4863;
+    --librete-excessive: #9e4410;
+    --librete-space-1: 4px;
+    --librete-space-2: 8px;
+    --librete-space-3: 12px;
+    --librete-space-4: 16px;
+    --librete-font-heading: "Helvetica Neue", "Arial Narrow", "Segoe UI", "Roboto", sans-serif;
+    --librete-font-body: "Helvetica Neue", "Segoe UI", "Roboto", Arial, sans-serif;
+}
+
+/* Settings Sidebar Section */
+.librete-settings-section {
+    gap: 6px;
+    margin-bottom: var(--librete-space-2);
+}

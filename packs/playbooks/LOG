@@ -1,0 +1,5 @@
+2026/12/21-10:37:43.808 826c Delete type=3 #1
+2026/12/21-10:37:43.824 9d70 Level-0 table #5: started
+2026/12/21-10:37:43.830 9d70 Level-0 table #5: 21312 bytes OK
+2026/12/21-10:37:43.831 9d70 Delete type=0 #3
+2026/12/21-10:37:43.831 9d70 Manual compaction at level-0 from '!items!libPlaybk0000001' @ 72057594037927935 : 1 .. '!items!libPlaybk0000011' @ 0 : 0; will stop at (end)

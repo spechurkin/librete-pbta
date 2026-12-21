@@ -1,0 +1,184 @@
+/* --------------------------------------------------------------------------
+   Items — Moves & Equipment Lists, Icons, Descriptions & Tags
+   -------------------------------------------------------------------------- */
+
+.pbta.sheet.actor.librete-sheet .items-list {
+    min-width: 0;
+    width: 100%;
+    max-width: 100%;
+}
+
+/* Moves & Equipment Groups */
+.pbta.sheet.actor.librete-sheet .cell--group {
+    margin-bottom: 14px;
+}
+
+.pbta.sheet.actor.librete-sheet .cell--group:last-child {
+    margin-bottom: 0;
+}
+
+.pbta.sheet.actor.librete-sheet .cell--moves > .cell__title,
+.pbta.sheet.actor.librete-sheet .cell--equipment > .cell__title {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--librete-space-2);
+    padding: 2px 0 6px;
+    margin: 0 0 6px;
+}
+
+.pbta.sheet.actor.librete-sheet button.item-control.item-create {
+    width: 28px;
+    height: 28px;
+    flex: 0 0 28px;
+    padding: 0;
+    margin: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 1;
+}
+
+/* Moves & Equipment items */
+.pbta.sheet.actor.librete-sheet .items-list .item {
+    border-bottom: 1px solid var(--librete-rain);
+    padding: 6px 2px;
+    gap: var(--librete-space-2);
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.pbta.sheet.actor.librete-sheet .items-list .item:first-child {
+    padding-top: var(--librete-space-1);
+}
+
+.pbta.sheet.actor.librete-sheet .items-list .item-avatar,
+.pbta.sheet.actor.librete-sheet .items-list .item-showMove {
+    flex: 0 0 32px;
+    width: 32px;
+    height: 32px;
+    border-radius: 0;
+}
+
+.pbta.sheet.actor.librete-sheet .items-list .item-name {
+    flex: 1 1 0%;
+    min-width: 140px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-family: var(--librete-font-heading);
+    font-size: 0.96rem;
+    font-weight: 800;
+    line-height: 1.25;
+    color: var(--librete-ink);
+}
+
+.pbta.sheet.actor.librete-sheet .items-list .item-label {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--librete-space-1);
+    flex: 1 1 auto;
+    min-width: 0;
+    border-left: 4px solid var(--librete-ink);
+    padding: 2px 0 2px var(--librete-space-2);
+}
+
+.pbta.sheet.actor.librete-sheet .items-list .item-label::after {
+    display: none;
+    content: none;
+}
+
+.pbta.sheet.actor.librete-sheet .items-list .item-meta.tags {
+    flex: 0 1 auto;
+    gap: var(--librete-space-1);
+    flex-wrap: wrap;
+    justify-content: flex-end;
+}
+
+.pbta.sheet.actor.librete-sheet .items-list .item-meta.tags > span + span {
+    margin-left: 0;
+}
+
+.pbta.sheet.actor.librete-sheet .items-list .item-controls {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    flex: 0 0 auto;
+}
+
+.pbta.sheet.actor.librete-sheet .items-list .item-control {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 24px;
+    height: 24px;
+    color: var(--librete-slate-mid);
+}
+
+.pbta.sheet.actor.librete-sheet .items-list .item-control:hover {
+    color: var(--librete-ink);
+}
+
+.pbta.sheet.actor.librete-sheet .items-list .item-description {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    overflow-wrap: break-word;
+    background: var(--librete-rain-light);
+    border-left: 3px solid var(--librete-slate);
+    padding: var(--librete-space-2) var(--librete-space-3);
+    margin-top: 6px;
+    font-size: 0.88rem;
+    line-height: 1.45;
+    color: var(--librete-ink);
+}
+
+.pbta.sheet.actor.librete-sheet .items-list .item-description ul,
+.pbta.sheet.actor.librete-sheet .items-list .item-description ol {
+    margin: 4px 0 6px;
+    padding-left: 18px;
+}
+
+.pbta.sheet.actor.librete-sheet .items-list .item-description ul:last-child,
+.pbta.sheet.actor.librete-sheet .items-list .item-description ol:last-child {
+    margin-bottom: 0;
+}
+
+.pbta.sheet.actor.librete-sheet .items-list .item-description p {
+    margin: 0 0 6px;
+}
+
+.pbta.sheet.actor.librete-sheet .items-list .item-description p:last-child {
+    margin-bottom: 0;
+}
+
+.pbta.sheet.actor.librete-sheet .items-list .item-description .result {
+    margin-top: 6px;
+    padding-top: 6px;
+}
+
+.pbta.sheet.actor.librete-sheet .items-list .item-icon {
+    box-sizing: border-box;
+    width: 32px;
+    height: 32px;
+    object-fit: cover;
+    display: block;
+    border: 1.5px solid var(--librete-ink);
+    border-radius: 0;
+    box-shadow: none;
+    background: var(--librete-ink);
+}
+
+.pbta.sheet.actor.librete-sheet .tag,
+.pbta.sheet.actor.librete-sheet .tags .tag {
+    background: var(--librete-ink);
+    color: var(--librete-white);
+    border-radius: 0;
+    font-size: 0.76rem;
+    line-height: 1.25;
+    letter-spacing: 0.02em;
+    margin: 0;
+    padding: 2px 6px;
+    white-space: nowrap;
+}

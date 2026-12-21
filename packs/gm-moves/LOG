@@ -1,0 +1,5 @@
+2026/12/21-10:37:44.513 9970 Delete type=3 #1
+2026/12/21-10:37:44.528 7268 Level-0 table #5: started
+2026/12/21-10:37:44.529 7268 Level-0 table #5: 3901 bytes OK
+2026/12/21-10:37:44.531 7268 Delete type=0 #3
+2026/12/21-10:37:44.532 7268 Manual compaction at level-0 from '!items!libGmMove0000001' @ 72057594037927935 : 1 .. '!items!libNpcMov0000004' @ 0 : 0; will stop at (end)

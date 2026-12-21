@@ -1,0 +1,5 @@
+2026/12/21-10:37:45.578 7b3c Delete type=3 #1
+2026/12/21-10:37:45.586 97b8 Level-0 table #5: started
+2026/12/21-10:37:45.587 97b8 Level-0 table #5: 4886 bytes OK
+2026/12/21-10:37:45.589 97b8 Delete type=0 #3
+2026/12/21-10:37:45.589 97b8 Manual compaction at level-0 from '!journal!libJrnEnt0000001' @ 72057594037927935 : 1 .. '!journal.pages!libJrnEnt0000003.libJrnPag0000006' @ 0 : 0; will stop at (end)

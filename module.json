@@ -1,0 +1,182 @@
+{
+  "id": "librete-pbta",
+  "title": "Libreté (PbtA)",
+  "description": "Unofficial Libreté RPG add-on module for the Powered by the Apocalypse (PbtA) system in Foundry VTT v13–v14",
+  "version": "[version]",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "14"
+  },
+  "authors": [
+    {
+      "name": "HoloLight17"
+    }
+  ],
+  "relationships": {
+    "systems": [
+      {
+        "id": "pbta",
+        "type": "system",
+        "compatibility": {
+          "minimum": "1.1.21",
+          "verified": "1.2"
+        }
+      }
+    ],
+    "recommends": [
+      {
+        "id": "babele",
+        "type": "module",
+        "reason": "Enables Russian compendium translations when playing in Russian."
+      }
+    ]
+  },
+  "esmodules": [
+    "module/librete-pbta.mjs"
+  ],
+  "styles": [
+    "styles/base.css",
+    "styles/sheets.css",
+    "styles/items.css",
+    "styles/dialogs.css",
+    "styles/chat.css"
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    },
+    {
+      "lang": "ru",
+      "name": "Русский",
+      "path": "lang/ru.json"
+    }
+  ],
+  "packs": [
+    {
+      "name": "basic-moves",
+      "label": "LIBRETE.Packs.basicMoves",
+      "path": "packs/basic-moves",
+      "type": "Item",
+      "system": "pbta",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "archetype-moves",
+      "label": "LIBRETE.Packs.archetypeMoves",
+      "path": "packs/archetype-moves",
+      "type": "Item",
+      "system": "pbta",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "playbooks",
+      "label": "LIBRETE.Packs.playbooks",
+      "path": "packs/playbooks",
+      "type": "Item",
+      "system": "pbta",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "equipment",
+      "label": "LIBRETE.Packs.equipment",
+      "path": "packs/equipment",
+      "type": "Item",
+      "system": "pbta",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "gm-moves",
+      "label": "LIBRETE.Packs.gmMoves",
+      "path": "packs/gm-moves",
+      "type": "Item",
+      "system": "pbta",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "sirens",
+      "label": "LIBRETE.Packs.sirens",
+      "path": "packs/sirens",
+      "type": "Actor",
+      "system": "pbta",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "roll-tables",
+      "label": "LIBRETE.Packs.rollTables",
+      "path": "packs/roll-tables",
+      "type": "RollTable",
+      "system": "pbta",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "journals",
+      "label": "LIBRETE.Packs.journals",
+      "path": "packs/journals",
+      "type": "JournalEntry",
+      "system": "pbta",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "Libreté",
+      "sorting": "m",
+      "color": "#1c2630",
+      "packs": [
+        "playbooks",
+        "basic-moves",
+        "archetype-moves",
+        "equipment",
+        "gm-moves",
+        "sirens",
+        "roll-tables",
+        "journals"
+      ]
+    }
+  ],
+  "flags": {
+    "hotReload": {
+      "extensions": [
+        "css",
+        "html",
+        "hbs",
+        "json"
+      ],
+      "paths": [
+        "styles",
+        "lang",
+        "templates"
+      ]
+    }
+  },
+  "url": "https://github.com/spechurkin/librete-pbta",
+  "manifest": "https://github.com/spechurkin/librete-pbta/releases/latest/download/module.json",
+  "download": "https://github.com/spechurkin/librete-pbta/releases/download/[version]/module.zip",
+  "readme": "README.md"
+}

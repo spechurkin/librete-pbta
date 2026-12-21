@@ -1,0 +1,5 @@
+2026/12/21-10:37:43.455 8b24 Delete type=3 #1
+2026/12/21-10:37:43.520 9f04 Level-0 table #5: started
+2026/12/21-10:37:43.522 9f04 Level-0 table #5: 23492 bytes OK
+2026/12/21-10:37:43.524 9f04 Delete type=0 #3
+2026/12/21-10:37:43.524 9f04 Manual compaction at level-0 from '!items!libArcAdl0000001' @ 72057594037927935 : 1 .. '!items!libMoldMov000005' @ 0 : 0; will stop at (end)

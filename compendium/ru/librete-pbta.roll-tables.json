@@ -1,0 +1,389 @@
+{
+  "label": "Либрете: Таблицы Невзгоды (генератор НИП)",
+  "entries": {
+    "libRollTbl000001": {
+      "name": "НИП — Пол (1d6)",
+      "description": "Приложение 3 (стр. 138): определить пол персонажа ведущего.",
+      "results": {
+        "libRollTbl00r001": {
+          "description": "Мальчик"
+        },
+        "libRollTbl00r002": {
+          "description": "Девочка"
+        },
+        "libRollTbl00r003": {
+          "description": "Трудно сказать (слишком мал, андрогин, замаскирован и т.д.)"
+        }
+      }
+    },
+    "libRollTbl000002": {
+      "name": "НИП — Что он здесь делает? (1d6)",
+      "description": "Приложение 3 (стр. 138): причина появления НИП в сцене.",
+      "results": {
+        "libRollTbl00r001": {
+          "description": "Хочет помешать кому-то что-то сделать."
+        },
+        "libRollTbl00r002": {
+          "description": "Ищет помощи."
+        },
+        "libRollTbl00r003": {
+          "description": "Просто выполняет свою работу."
+        },
+        "libRollTbl00r004": {
+          "description": "Хочет что-то исправить."
+        },
+        "libRollTbl00r005": {
+          "description": "Ищет возможности разжиться чем-то или спустить пар."
+        },
+        "libRollTbl00r006": {
+          "description": "Это тайна или постыдный секрет, о котором никто не должен знать."
+        }
+      }
+    },
+    "libRollTbl000003": {
+      "name": "НИП — Архетип (1d6)",
+      "description": "Приложение 3 (стр. 139): случайная категория НИП.",
+      "results": {
+        "libRollTbl00r001": {
+          "description": "Бугай / Солдат"
+        },
+        "libRollTbl00r002": {
+          "description": "Обычный прохожий"
+        },
+        "libRollTbl00r003": {
+          "description": "Малыш"
+        },
+        "libRollTbl00r004": {
+          "description": "Вожак банды"
+        },
+        "libRollTbl00r005": {
+          "description": "Чудик"
+        },
+        "libRollTbl00r006": {
+          "description": "Не ребёнок (Сирена, зверь, взрослый)"
+        }
+      }
+    },
+    "libRollTbl000004": {
+      "name": "НИП — Провокационный вопрос при первой встрече (2d6)",
+      "description": "Приложение 3 (стр. 140): задайте игроку при встрече с новым НИП.",
+      "results": {
+        "libRollTbl00r001": {
+          "description": "Что он имеет против вас? Почему это создаёт проблему сейчас?"
+        },
+        "libRollTbl00r002": {
+          "description": "Почему он поклялся погубить вас?"
+        },
+        "libRollTbl00r003": {
+          "description": "Вы прибыли в Либрете вместе, так почему больше не видитесь?"
+        },
+        "libRollTbl00r004": {
+          "description": "Что он украл у вас?"
+        },
+        "libRollTbl00r005": {
+          "description": "Что мешает вам вместе прожить вашу любовную историю?"
+        },
+        "libRollTbl00r006": {
+          "description": "У вас есть общий «деловой» интерес: на чём он основан?"
+        },
+        "libRollTbl00r007": {
+          "description": "Почему вы ни разу не разговаривали, хотя возможностей было предостаточно?"
+        },
+        "libRollTbl00r008": {
+          "description": "Что вас всегда в нём восхищало?"
+        },
+        "libRollTbl00r009": {
+          "description": "О каком его важном поступке в прошлом вы помните до сих пор?"
+        },
+        "libRollTbl00r010": {
+          "description": "Чем вы ему обязаны?"
+        },
+        "libRollTbl00r011": {
+          "description": "Какая ужасная тайна о вас ему известна?"
+        }
+      }
+    },
+    "libRollTbl000005": {
+      "name": "Имена детей — Мальчики",
+      "description": "Список мужских имён детей Либрете (стр. 128, 140).",
+      "results": {
+        "libRollTbl00r001": {
+          "description": "Реми"
+        },
+        "libRollTbl00r002": {
+          "description": "Жан-Жан"
+        },
+        "libRollTbl00r003": {
+          "description": "Винсент"
+        },
+        "libRollTbl00r004": {
+          "description": "Николя"
+        },
+        "libRollTbl00r005": {
+          "description": "Стив"
+        },
+        "libRollTbl00r006": {
+          "description": "Вивьен"
+        },
+        "libRollTbl00r007": {
+          "description": "Жюльен"
+        },
+        "libRollTbl00r008": {
+          "description": "Комо"
+        },
+        "libRollTbl00r009": {
+          "description": "Боббин"
+        },
+        "libRollTbl00r010": {
+          "description": "Пьер"
+        },
+        "libRollTbl00r011": {
+          "description": "Адам"
+        },
+        "libRollTbl00r012": {
+          "description": "Йассен"
+        },
+        "libRollTbl00r013": {
+          "description": "Момо"
+        },
+        "libRollTbl00r014": {
+          "description": "ДжейСи"
+        },
+        "libRollTbl00r015": {
+          "description": "Малик"
+        },
+        "libRollTbl00r016": {
+          "description": "Барбо"
+        },
+        "libRollTbl00r017": {
+          "description": "Тэнь"
+        },
+        "libRollTbl00r018": {
+          "description": "ДжиДжи"
+        },
+        "libRollTbl00r019": {
+          "description": "Антуан"
+        },
+        "libRollTbl00r020": {
+          "description": "Ромарик"
+        },
+        "libRollTbl00r021": {
+          "description": "Фабьен"
+        },
+        "libRollTbl00r022": {
+          "description": "Фредерик"
+        },
+        "libRollTbl00r023": {
+          "description": "Джером"
+        },
+        "libRollTbl00r024": {
+          "description": "Карло"
+        },
+        "libRollTbl00r025": {
+          "description": "Себ"
+        },
+        "libRollTbl00r026": {
+          "description": "Матье"
+        },
+        "libRollTbl00r027": {
+          "description": "Жерем"
+        },
+        "libRollTbl00r028": {
+          "description": "Стэн"
+        },
+        "libRollTbl00r029": {
+          "description": "Адриен"
+        },
+        "libRollTbl00r030": {
+          "description": "Билли Бой"
+        },
+        "libRollTbl00r031": {
+          "description": "Том"
+        },
+        "libRollTbl00r032": {
+          "description": "Месси"
+        },
+        "libRollTbl00r033": {
+          "description": "Салаа"
+        },
+        "libRollTbl00r034": {
+          "description": "Рафик"
+        },
+        "libRollTbl00r035": {
+          "description": "Албан"
+        },
+        "libRollTbl00r036": {
+          "description": "Давид"
+        }
+      }
+    },
+    "libRollTbl000006": {
+      "name": "Имена детей — Девочки",
+      "description": "Список женских имён детей Либрете (стр. 128, 140).",
+      "results": {
+        "libRollTbl00r001": {
+          "description": "Сицинь"
+        },
+        "libRollTbl00r002": {
+          "description": "Софи"
+        },
+        "libRollTbl00r003": {
+          "description": "Анаис"
+        },
+        "libRollTbl00r004": {
+          "description": "Хлоя"
+        },
+        "libRollTbl00r005": {
+          "description": "Нат"
+        },
+        "libRollTbl00r006": {
+          "description": "Евгения"
+        },
+        "libRollTbl00r007": {
+          "description": "Жеральдина"
+        },
+        "libRollTbl00r008": {
+          "description": "Антуанетта"
+        },
+        "libRollTbl00r009": {
+          "description": "Сама"
+        },
+        "libRollTbl00r010": {
+          "description": "Гелла"
+        },
+        "libRollTbl00r011": {
+          "description": "Альба"
+        },
+        "libRollTbl00r012": {
+          "description": "Габриэлла"
+        },
+        "libRollTbl00r013": {
+          "description": "Монда"
+        },
+        "libRollTbl00r014": {
+          "description": "Алисия"
+        },
+        "libRollTbl00r015": {
+          "description": "Брунгильда"
+        },
+        "libRollTbl00r016": {
+          "description": "Дженнифер"
+        },
+        "libRollTbl00r017": {
+          "description": "Клио"
+        },
+        "libRollTbl00r018": {
+          "description": "Кармелла"
+        },
+        "libRollTbl00r019": {
+          "description": "Рози"
+        },
+        "libRollTbl00r020": {
+          "description": "Кэти"
+        },
+        "libRollTbl00r021": {
+          "description": "Джойс"
+        },
+        "libRollTbl00r022": {
+          "description": "Сараи"
+        },
+        "libRollTbl00r023": {
+          "description": "Джой"
+        },
+        "libRollTbl00r024": {
+          "description": "Серенити"
+        },
+        "libRollTbl00r025": {
+          "description": "Чейенн"
+        },
+        "libRollTbl00r026": {
+          "description": "Сего"
+        },
+        "libRollTbl00r027": {
+          "description": "Джульетта"
+        },
+        "libRollTbl00r028": {
+          "description": "Лора"
+        },
+        "libRollTbl00r029": {
+          "description": "Китти"
+        },
+        "libRollTbl00r030": {
+          "description": "Лаэти"
+        },
+        "libRollTbl00r031": {
+          "description": "Каро"
+        },
+        "libRollTbl00r032": {
+          "description": "Лори"
+        },
+        "libRollTbl00r033": {
+          "description": "Джули"
+        },
+        "libRollTbl00r034": {
+          "description": "ДиДи"
+        },
+        "libRollTbl00r035": {
+          "description": "Ленора"
+        },
+        "libRollTbl00r036": {
+          "description": "Фиона"
+        }
+      }
+    },
+    "libRollTbl000007": {
+      "name": "Прозвища детей",
+      "description": "Список прозвищ для обитателей Либрете (стр. 140).",
+      "results": {
+        "libRollTbl00r001": {
+          "description": "Шрам"
+        },
+        "libRollTbl00r002": {
+          "description": "Олух"
+        },
+        "libRollTbl00r003": {
+          "description": "Шмяк"
+        },
+        "libRollTbl00r004": {
+          "description": "Жесткач"
+        },
+        "libRollTbl00r005": {
+          "description": "Стрелок"
+        },
+        "libRollTbl00r006": {
+          "description": "Пух"
+        },
+        "libRollTbl00r007": {
+          "description": "Плюшка"
+        },
+        "libRollTbl00r008": {
+          "description": "Отморозок"
+        },
+        "libRollTbl00r009": {
+          "description": "Паф"
+        },
+        "libRollTbl00r010": {
+          "description": "Одноглазый"
+        },
+        "libRollTbl00r011": {
+          "description": "Хромой"
+        },
+        "libRollTbl00r012": {
+          "description": "Крокодиловые туфли"
+        },
+        "libRollTbl00r013": {
+          "description": "Крёстный отец / Крёстная мать"
+        },
+        "libRollTbl00r014": {
+          "description": "Пояс"
+        },
+        "libRollTbl00r015": {
+          "description": "Жвачка"
+        },
+        "libRollTbl00r016": {
+          "description": "Пикас"
+        }
+      }
+    }
+  }
+}
